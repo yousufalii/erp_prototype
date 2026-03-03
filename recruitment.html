@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruitment Hub | Nexus ERP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .kanban-column {
+            min-width: 300px;
+            max-width: 300px;
+        }
+    </style>
+</head>
+
+<body class="text-slate-900 overflow-hidden">
+
+    <div class="flex min-h-screen">
+        <aside class="w-72 bg-white border-r border-slate-200 fixed h-full flex flex-col z-50">
+            <div class="p-6 flex items-center gap-3 border-b border-slate-50">
+                <div class="w-10 h-10 bg-slate-900 rounded-xl flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-lg font-bold block leading-none">Nexus ERP</span>
+                    <span class="text-[10px] text-indigo-600 font-bold uppercase tracking-tighter">Universal
+                        Edition</span>
+                </div>
+            </div>
+
+            <nav class="flex-1 overflow-y-auto p-4 space-y-6">
+                <div>
+                    <p class="px-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Core Operations
+                    </p>
+                    <div class="space-y-1">
+                        <a href="index.html"
+                            class="flex items-center gap-3 px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                            </svg>
+                            Control Tower
+                        </a>
+                        <div class="group">
+                            <button
+                                class="w-full flex items-center justify-between px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                                <div class="flex items-center gap-3">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                                    </svg>
+                                    Human Capital
+                                </div>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+                            <div class="ml-10 space-y-1 mt-1 border-l border-slate-100 pl-4">
+                                <a href="organization.html"
+                                    class="block text-xs text-slate-500 hover:text-indigo-600 py-1.5 transition-all">Organization</a>
+                                <a href="employee.html"
+                                    class="block text-xs text-slate-500 hover:text-indigo-600 py-1.5 transition-all">People</a>
+                                <a href="recruitment.html"
+                                    class="block text-xs font-medium text-indigo-600 py-1.5 transition-all">Recruitment</a>
+                                <a href="attendance.html"
+                                    class="block text-xs text-slate-500 hover:text-indigo-600 py-1.5 transition-all">Attendance</a>
+                                <a href="leave.html"
+                                    class="block text-xs text-slate-500 hover:text-indigo-600 py-1.5 transition-all">Leave</a>
+                                <a href="payroll.html"
+                                    class="block text-xs text-slate-500 hover:text-indigo-600 py-1.5 transition-all">Payroll</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="px-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Accounting</p>
+                    <div class="space-y-1">
+                        <button
+                            class="w-full flex items-center justify-between px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                </svg>
+                                General Ledger
+                            </div>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                        <button
+                            class="w-full flex items-center justify-between px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                Accounts Payable
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="px-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Revenue & Stock
+                    </p>
+                    <div class="space-y-1">
+                        <button
+                            class="w-full flex items-center justify-between px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                                </svg>
+                                Sales & CRM
+                            </div>
+                        </button>
+                        <button
+                            class="w-full flex items-center justify-between px-4 py-2.5 text-slate-600 hover:bg-slate-50 rounded-xl text-sm transition-all">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                                </svg>
+                                Inventory Hub
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="p-4 bg-slate-50 border-t border-slate-100">
+                <div class="flex items-center gap-3 p-2 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-xs">
+                        AS</div>
+                    <div class="flex-1 overflow-hidden">
+                        <p class="text-xs font-bold truncate">Al-Siddiq Logistics</p>
+                        <p class="text-[9px] text-green-600 font-bold uppercase">Enterprise Tier</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="ml-72 flex-1 flex flex-col min-w-0">
+            <header
+                class="h-20 bg-white border-b border-slate-200 px-8 flex items-center justify-between sticky top-0 z-10">
+                <div>
+                    <h1 class="text-xl font-bold">Recruitment Pipeline</h1>
+                    <p class="text-xs text-slate-400 font-medium">Tracking 24 active candidates across 5 open positions
+                    </p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button
+                        class="px-4 py-2 border border-slate-200 text-slate-600 rounded-xl text-xs font-bold hover:bg-slate-50 transition-all">Job
+                        Board Settings</button>
+                    <button
+                        class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-indigo-100">+
+                        Create New Job</button>
+                </div>
+            </header>
+
+            <div class="px-8 py-4 bg-white border-b border-slate-200 flex items-center gap-4 overflow-x-auto">
+                <button
+                    class="px-4 py-1.5 bg-indigo-600 text-white rounded-lg text-xs font-bold whitespace-nowrap">Senior
+                    UI Designer (4)</button>
+                <button
+                    class="px-4 py-1.5 bg-slate-100 text-slate-500 rounded-lg text-xs font-bold whitespace-nowrap hover:bg-slate-200">Backend
+                    Engineer (12)</button>
+                <button
+                    class="px-4 py-1.5 bg-slate-100 text-slate-500 rounded-lg text-xs font-bold whitespace-nowrap hover:bg-slate-200">Sales
+                    Manager (8)</button>
+            </div>
+
+            <div class="flex-1 overflow-x-auto p-8 bg-slate-50/50">
+                <div class="flex gap-6 h-full">
+
+                    <div class="kanban-column flex flex-col gap-4">
+                        <div class="flex items-center justify-between px-2">
+                            <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Sourcing
+                                (12)</span>
+                            <button class="text-slate-400 hover:text-indigo-600 font-bold">+</button>
+                        </div>
+                        <div class="space-y-3 overflow-y-auto">
+                            <div
+                                class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm hover:border-indigo-300 transition-all cursor-grab active:scale-95">
+                                <div class="flex justify-between items-start mb-3">
+                                    <img src="https://ui-avatars.com/api/?name=Ali+Khan&background=f1f5f9&color=64748b"
+                                        class="w-8 h-8 rounded-lg">
+                                    <span
+                                        class="text-[9px] font-bold bg-amber-50 text-amber-600 px-2 py-0.5 rounded">Urgent</span>
+                                </div>
+                                <h4 class="text-sm font-bold text-slate-800">Ali Khan</h4>
+                                <p class="text-[10px] text-slate-400 mb-4">Applied via LinkedIn • 2d ago</p>
+                                <div class="flex items-center justify-between pt-3 border-t border-slate-50">
+                                    <div class="flex gap-1">
+                                        <span
+                                            class="w-4 h-4 bg-slate-100 rounded flex items-center justify-center text-[8px]">📄</span>
+                                    </div>
+                                    <span class="text-[10px] font-bold text-slate-500">Score: 8.4</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kanban-column flex flex-col gap-4">
+                        <div class="flex items-center justify-between px-2">
+                            <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Interview
+                                (4)</span>
+                        </div>
+                        <div class="space-y-3">
+                            <div
+                                class="bg-white p-4 rounded-2xl border-l-4 border-l-indigo-500 shadow-sm border border-slate-200">
+                                <h4 class="text-sm font-bold text-slate-800">Sara Ahmed</h4>
+                                <p class="text-[10px] text-slate-400 mb-3">Today at 03:00 PM</p>
+                                <div class="flex items-center gap-2">
+                                    <div class="flex -space-x-2">
+                                        <img src="https://ui-avatars.com/api/?name=H+M"
+                                            class="w-5 h-5 rounded-full border border-white">
+                                        <img src="https://ui-avatars.com/api/?name=C+T"
+                                            class="w-5 h-5 rounded-full border border-white">
+                                    </div>
+                                    <span class="text-[9px] font-medium text-slate-400">2 Interviewers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kanban-column flex flex-col gap-4 opacity-60">
+                        <div class="flex items-center justify-between px-2">
+                            <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Tech Task
+                                (2)</span>
+                        </div>
+                    </div>
+
+                    <div class="kanban-column flex flex-col gap-4">
+                        <div class="flex items-center justify-between px-2">
+                            <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Offered
+                                (1)</span>
+                        </div>
+                        <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-100 border-dashed text-center">
+                            <p class="text-[11px] font-bold text-emerald-700 italic">"Zohaib Malik" moved to Onboarding
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div
+                class="h-14 bg-white border-t border-slate-200 px-8 flex items-center justify-between text-[11px] font-bold text-slate-400">
+                <div class="flex gap-6">
+                    <span class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-500"></div> Job Board: Live
+                    </span>
+                    <span class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-slate-300"></div> Career Page: nexus.erp/careers
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <span>Avg. Time to Hire: 14 Days</span>
+                    <span class="text-indigo-600 cursor-pointer">View Analytics Report →</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
